@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T17:54:33.629448+00:00",
+  "generated_at": "2026-11-22T18:19:19.918651+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,19 +35,19 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$60.0K",
-      "delta": "+1.67%",
+      "val": "$60.7K",
+      "delta": "+1.05%",
       "dir": "up",
       "stale": false,
-      "as_of": "2026-11-21T17:54:33.629420+00:00"
+      "as_of": "2026-11-22T18:19:19.918615+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,679",
-      "delta": "+3.28%",
+      "val": "$1,714",
+      "delta": "+2.01%",
       "dir": "up",
       "stale": false,
-      "as_of": "2026-11-21T17:54:33.629438+00:00"
+      "as_of": "2026-11-22T18:19:19.918639+00:00"
     }
   ],
   "voices": [
@@ -64,14 +64,146 @@
   ],
   "news": [
     {
-      "title": "Bitcoin bounces 9% from two-year low to retake $60,000 as traders eye Monday’s stock open",
+      "title": "Private equity has been buying up hospice centers — with striking consequences",
+      "summary": "Medicare costs are higher and patients stay longer at hospice providers owned by private-equity firms, new research has found.",
+      "url": "https://www.marketwatch.com/story/private-equity-has-been-buying-up-hospice-centers-with-striking-consequences-63642545?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-22T17:22:00+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_b679864175",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Director of National Intelligence Jay Clayton warns Americans of 'bumps in the road' after tech outages",
+      "summary": "Clayton’s warning comes ahead of Thanksgiving travel, after separate outages disrupted air travel, Microsoft 365 and some bank transactions.",
+      "url": "https://www.cnbc.com/2026/11/22/jay-clayton-tech-outages-faa-microsoft-thanksgiving.html",
+      "source": "CNBC Top",
+      "published": "2026-11-22T17:14:03+00:00",
+      "topic": "Banking",
+      "importance": "high",
+      "id": "a_800477a288",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "‘Nvidia’s turmoil has me spooked’: Is it time to sell my stocks and buy real estate?",
+      "summary": "If you are tempted to ditch stocks for property or CDs, take a deep breath before making any sudden moves.",
+      "url": "https://www.marketwatch.com/story/nvidia-spooked-me-should-i-sell-my-stocks-or-ride-out-the-market-turmoil-560583c6?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-22T17:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_83ac48f708",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Corporate America hunts for ‘generational’ growth in AI, trading cards and the L.A. airport",
+      "summary": "There’s been no shortage of trends deemed once-in-a-generation by executives on earnings calls.",
+      "url": "https://www.marketwatch.com/story/corporate-america-hunts-for-generational-growth-in-ai-trading-cards-and-the-l-a-airport-3072eb1a?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-22T15:01:00+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_f4adae1f5a",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
+      "source": "CoinDesk",
+      "published": "2026-11-22T14:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_d33953a26a",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
+      "summary": "Wall Street analysts can help shortlist attractive dividend-paying stocks, as their recommendations are backed by thorough analysis of a company's financials.",
+      "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
+      "source": "CNBC Top",
+      "published": "2026-11-22T12:13:56+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_ead6b0c700",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "The Nasdaq is in freefall. Here's one stock to look at",
+      "summary": "Elevated options premiums are creating an opportunity in Amazon",
+      "url": "https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html",
+      "source": "CNBC Top",
+      "published": "2026-11-22T12:10:39+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_bce632a6c1",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-22T11:25:27+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Bitcoin briefly drops to $17K on Kraken, exchange upholds trades",
+      "summary": "Kraken said all orders were processed correctly and found no evidence of a security breach or compromised accounts.",
+      "url": "https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-22T09:33:06+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_d4237017fb",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
+      "summary": "Cyber reported unexpected minting of CYBER tokens on Solana, followed by tokens moving out of its Ethereum bridge lockbox, prompting an investigation.",
+      "url": "https://cointelegraph.com/news/upbit-bithumb-suspend-cyber-transfers-bridge-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-22T07:24:05+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_7ac4246728",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
+      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-21T21:37:10+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_065ad1b230",
+      "date": "2026-11-21"
+    },
+    {
+      "title": "A tale of two Nvidias",
+      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
+      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-21T21:07:42+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_e99e8a22ec",
+      "date": "2026-11-21"
+    },
+    {
+      "title": "Bitcoin rebounds above $60,000 after $1.8 billion crypto liquidation wave",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
       "source": "CoinDesk",
       "published": "2026-11-21T17:50:00+00:00",
       "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_bdfb5b7c09",
+      "importance": "high",
+      "id": "a_cdaa1f017d",
       "date": "2026-11-21"
     },
     {
@@ -108,32 +240,10 @@
       "date": "2026-11-21"
     },
     {
-      "title": "Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag",
-      "summary": "Cheap valuation multiples for memory stocks have historically been associated with peak pricing levels, according to analysts.",
-      "url": "https://www.marketwatch.com/story/micron-and-sandisk-stocks-might-look-like-bargains-but-analysts-say-thats-actually-a-red-flag-da1f1f5d?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-21T15:35:00+00:00",
-      "topic": "Valuation",
-      "importance": "normal",
-      "id": "a_048a481c40",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "‘Nvidia’s turmoil has me spooked’: Is it time to sell my stocks?",
-      "summary": "If you are tempted to ditch stocks for property or CDs, take a deep breath before making any sudden moves.",
-      "url": "https://www.marketwatch.com/story/nvidia-spooked-me-should-i-sell-my-stocks-or-ride-out-the-market-turmoil-560583c6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-21T15:15:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_71c200d81f",
-      "date": "2026-11-21"
-    },
-    {
       "title": "Tech outages are fueling a new doomsday economy",
       "summary": "Recent technology outages have left some worried about AI cyberattacks and the U.S. electricity grid. The doomsday economy is heating up as a result.",
       "url": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
-      "source": "CNBC Top",
+      "source": "CNBC Economy",
       "published": "2026-11-21T15:04:56+00:00",
       "topic": "AI",
       "importance": "normal",
@@ -141,14 +251,14 @@
       "date": "2026-11-21"
     },
     {
-      "title": "Why Anthropic's blockbuster IPO couldn't escape the stock market correction",
-      "summary": "Anthropic's IPO was a big public market success for the company, but Friday's selloff shows that valuing the AI stock will remain volatile for investors.",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html",
-      "source": "CNBC Top",
-      "published": "2026-11-21T14:07:53+00:00",
+      "title": "OpenAI, Anthropic and rivals seek AI agent rules to prevent commerce chaos",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/11/21/openai-anthropic-and-rivals-seek-ai-agent-rules-to-prevent-commerce-chaos",
+      "source": "CoinDesk",
+      "published": "2026-11-21T14:00:00+00:00",
       "topic": "AI",
       "importance": "normal",
-      "id": "a_1cec343007",
+      "id": "a_74a4cfdf16",
       "date": "2026-11-21"
     },
     {
@@ -163,25 +273,14 @@
       "date": "2026-11-21"
     },
     {
-      "title": "The five best stocks to buy before year-end, according to Bank of America",
-      "summary": "Bank of America said there are several stocks that all investors should own by the end of 2026.",
-      "url": "https://www.cnbc.com/2026/11/21/five-best-stocks-to-buy-before-year-end-according-to-bank-of-america.html",
+      "title": "S&P 500 correction: Five forces behind the market sell-off",
+      "summary": "The S&P 500 and Dow Jones Industrial Average closed in correction territory, off 10% from their records. The Nasdaq Composite lost its gain for the year.",
+      "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
       "source": "CNBC Top",
-      "published": "2026-11-21T13:04:17+00:00",
-      "topic": "Investment Banking",
+      "published": "2026-11-21T11:29:25+00:00",
+      "topic": "Stocks",
       "importance": "normal",
-      "id": "a_dce9805436",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-21T11:18:52+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
+      "id": "a_ceaf665cb5",
       "date": "2026-11-21"
     },
     {
@@ -229,14 +328,14 @@
       "date": "2026-11-21"
     },
     {
-      "title": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis",
-      "summary": "Once the most valuable company in the world, Nvidia now ranks fourth behind Apple, Microsoft and Alphabet.",
-      "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+      "title": "S&P 500 and Dow close in correction; Nasdaq erases 2026 gain as AI rout picks up steam",
+      "summary": "A decline in Anthropic shares weighed on the broader market following the artificial intelligence giant's public market debut in the previous session.",
+      "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
       "source": "CNBC Top",
-      "published": "2026-11-20T22:59:33+00:00",
+      "published": "2026-11-20T23:46:18+00:00",
       "topic": "AI",
-      "importance": "critical",
-      "id": "a_a8ef34fc03",
+      "importance": "normal",
+      "id": "a_80eb212556",
       "date": "2026-11-20"
     },
     {
@@ -248,17 +347,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_8b6c295a99",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
-      "summary": "Cybersecurity companies have been hunting for acquisitions in the AI era.",
-      "url": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html",
-      "source": "CNBC Top",
-      "published": "2026-11-20T21:35:24+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_cc8d4220a3",
       "date": "2026-11-20"
     },
     {
@@ -441,7 +529,7 @@
       "title": "The bull market has a new problem. The 'smart money' is selling",
       "summary": "Companies are shifting from share buybacks to stock issuance, adding new supply. Anthropic’s $81 billion IPO puts that demand to the test.",
       "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-      "source": "CNBC Finance",
+      "source": "CNBC Top",
       "published": "2026-11-20T14:15:29+00:00",
       "topic": "AI",
       "importance": "high",
@@ -636,28 +724,6 @@
       "date": "2026-11-20"
     },
     {
-      "title": "This Bitcoin miner sold 267 BTC to clear $22 million debt. It still may not survive",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
-      "source": "CoinDesk",
-      "published": "2026-11-20T05:32:25+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_5a08d339e6",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "Big money bought a net $4 billion of bitcoin funds in Q3, ending 9 months of selling",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling",
-      "source": "CoinDesk",
-      "published": "2026-11-20T05:20:51+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_1bde685f07",
-      "date": "2026-11-20"
-    },
-    {
       "title": "Institutions pile back into US Bitcoin ETFs in Q3 after selling streak",
       "summary": "Asset managers added the equivalent of 49,229 Bitcoin to their US Bitcoin ETF holdings in the third quarter, reversing three quarters of net selling.",
       "url": "https://cointelegraph.com/markets/institutional-bitcoin-etf-holdings-clock-record-quarter-after-selling-streak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -746,17 +812,6 @@
       "date": "2026-11-19"
     },
     {
-      "title": "Hyperliquid Anthropic futures priced within 1% of Nasdaq opening price",
-      "summary": "Hyperliquid traders priced Anthropic futures within 1% of the stock’s Nasdaq opening price, as trading surged ahead of the AI company’s IPO.",
-      "url": "https://cointelegraph.com/markets/hyperliquid-anthropic-futures-nasdaq-opening-price?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-19T20:33:24+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_40bb60a91c",
-      "date": "2026-11-19"
-    },
-    {
       "title": "Peterson: Nvidia’s leadership crisis tests the chipmaker’s role as the ‘central bank of AI’",
       "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage.",
       "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
@@ -787,28 +842,6 @@
       "topic": "AI",
       "importance": "high",
       "id": "a_9aeef5312d",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "Ethereum’s Glamsterdam upgrade could slip to May 2027 over compatibility concerns",
-      "summary": "Ethereum developers are weighing changes to gas pricing proposals that could disrupt existing smart contracts, after contacting at least 50 affected companies.",
-      "url": "https://cointelegraph.com/news/ethereum-glamsterdam-could-slip-to-may-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-19T18:20:49+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_604749ce35",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "Why higher rates could slow Bitcoin buying at treasury firms",
-      "summary": "A treasury company can have years of dividends covered and still struggle to sell new shares on terms that make another Bitcoin purchase worthwhile.",
-      "url": "https://cointelegraph.com/news/why-higher-rates-could-slow-bitcoin-buying-at-treasury-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-19T18:09:32+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8bfd70d785",
       "date": "2026-11-19"
     },
     {
@@ -845,17 +878,6 @@
       "date": "2026-11-19"
     },
     {
-      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-      "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure.",
-      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-19T16:19:41+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_51650762fb",
-      "date": "2026-11-19"
-    },
-    {
       "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
@@ -864,17 +886,6 @@
       "topic": "Macroeconomics",
       "importance": "normal",
       "id": "a_21dbc1fd87",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-      "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead.",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-19T14:54:39+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_bca7e70eb3",
       "date": "2026-11-19"
     },
     {
@@ -930,17 +941,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_18c9f02ace",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-      "source": "ECB Press",
-      "published": "2026-11-18T09:00:00+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_d64298f42c",
       "date": "2026-11-18"
     }
   ]
