@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T20:03:24.670640+00:00",
+  "generated_at": "2026-11-27T19:50:12.092655+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,19 +35,19 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$60.6K",
-      "delta": "+1.22%",
-      "dir": "up",
+      "val": "$59.9K",
+      "delta": "−1.18%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-11-26T20:03:24.670616+00:00"
+      "as_of": "2026-11-27T19:50:12.092623+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,702",
-      "delta": "+1.07%",
-      "dir": "up",
+      "val": "$1,672",
+      "delta": "−1.95%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-11-26T20:03:24.670634+00:00"
+      "as_of": "2026-11-27T19:50:12.092643+00:00"
     }
   ],
   "voices": [
@@ -57,21 +57,527 @@
       "initials": "CL",
       "bg": "var(--p-mint)",
       "quote": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
-      "source": "CNBC Top",
+      "source": "CNBC Economy",
       "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     }
   ],
   "news": [
     {
-      "title": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
+      "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
+      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T19:23:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "critical",
+      "id": "a_ad0fb51383",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "OpenAI countersues Apple for stealing trade secrets",
+      "summary": "Apple in July sued OpenAI and two former employees, alleging misappropriation of its trade secrets to benefit the ChatGPT owner's foray into consumer hardware.",
+      "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T19:10:21+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_584d4e4df3",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
+      "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
+      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-27T18:53:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_3e2f046fd1",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T18:46:20+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_55257572a8",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "The warnings behind this week’s stock-market rally",
+      "summary": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist.",
+      "url": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-27T18:40:00+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_a7440d2c3d",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+      "summary": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
+      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T18:24:06+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_c7f939de9d",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
+      "summary": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
+      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T18:20:32+00:00",
+      "topic": "Aviation Finance",
+      "importance": "critical",
+      "id": "a_6a9068b01b",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "China sets March 2027 rollout for blockchain identity regulations",
+      "summary": "China has issued new regulations governing blockchain-based digital identities, setting rules for cross-platform verification and data privacy.",
+      "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T17:37:23+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_dbbadc0c86",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list",
+      "summary": "With a 12.3% total return in 2026, Disney is the 14th-best performing stock in the Dow Jones Industrial Average this year.",
+      "url": "https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T16:49:35+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_334ebbfaf7",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+      "summary": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T16:48:51+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_68368f7f84",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+      "summary": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
+      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T16:43:14+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_69a5616ee5",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
       "summary": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
       "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
       "source": "CNBC Top",
-      "published": "2026-11-26T18:44:15+00:00",
+      "published": "2026-11-27T15:52:00+00:00",
       "topic": "Macroeconomics",
       "importance": "normal",
-      "id": "a_68d3f9e617",
+      "id": "a_def60ce6c0",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Artificial intelligence usage is exploding, yet spending is stalling. Why a foundational rule of economics is breaking.",
+      "summary": "For frontier model lab developers, the increased consumption of AI tokens (the means by which they get paid for their compute) is a positive. However, they don’t seem to be generating revenues from it at the same rate.",
+      "url": "https://www.marketwatch.com/story/artificial-intelligence-usage-is-exploding-yet-spending-is-stalling-why-a-foundational-rule-of-economics-is-breaking-9c7ad4b3?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-27T15:01:00+00:00",
+      "topic": "AI",
+      "importance": "critical",
+      "id": "a_a3b9155668",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead",
+      "summary": "Jensen Huang faces tough questions from Congress this week. Good luck pinning him down, one analyst says.",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-tumbled-27-over-one-chaotic-month-the-next-big-test-lies-in-the-week-ahead-06449777?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-11-27T14:56:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_6c894d24a6",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+      "summary": "SAP is reportedly considering cutting 10,000 jobs as it reshapes its software business around AI.",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T14:52:40+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_49343f56ae",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "What was Coinbase worth while Nasdaq was closed?",
+      "summary": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on when you’d last checked the stock.",
+      "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T14:40:54+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_e8851a663d",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "source": "ECB Press",
+      "published": "2026-11-27T14:00:00+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_d4b84f74ae",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
+      "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
+      "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T13:44:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_6bb21445a0",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+      "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+      "source": "CNBC Finance",
+      "published": "2026-11-27T13:29:43+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_7a0682922a",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T13:28:26+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+      "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T13:21:56+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_d8d61cf707",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
+      "summary": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.",
+      "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T12:39:54+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_68c573917d",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
+      "summary": "About 74% of accounts were based in other EEA countries, highlighting the market’s cross-border nature and putting Europe’s supervisory framework in focus, FMA said.",
+      "url": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T12:20:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_60f0d2f805",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
+      "summary": "",
+      "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
+      "source": "CoinDesk",
+      "published": "2026-11-27T12:16:07+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_ad945089a1",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+      "summary": "AI stocks have fallen in recent times as investors question the sustainability of the AI boom.",
+      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+      "source": "CNBC Top",
+      "published": "2026-11-27T12:00:22+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_0e7cf8299c",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
+      "source": "CoinDesk",
+      "published": "2026-11-27T11:45:47+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_fe73c31fad",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
+      "source": "CoinDesk",
+      "published": "2026-11-27T11:34:37+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_e9ed7093a8",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
+      "summary": "",
+      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
+      "source": "CoinDesk",
+      "published": "2026-11-27T11:22:42+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_79137b0308",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
+      "summary": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
+      "url": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T11:14:28+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_0952808339",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
+      "source": "CoinDesk",
+      "published": "2026-11-27T10:51:27+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_2a338ee9bd",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
+      "summary": "",
+      "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
+      "source": "CoinDesk",
+      "published": "2026-11-27T10:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_e7f9d804e1",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
+      "source": "CoinDesk",
+      "published": "2026-11-27T09:49:55+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_e7aa500a5d",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "source": "ECB Press",
+      "published": "2026-11-27T09:00:00+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_b6b753ca03",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
+      "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
+      "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+      "source": "CNBC Economy",
+      "published": "2026-11-27T08:47:36+00:00",
+      "topic": "Banking",
+      "importance": "high",
+      "id": "a_52532f2bb3",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ESMA to overhaul EU’s MiCA crypto register in 2027",
+      "summary": "ESMA’s new MiCA register will replace manual reporting and introduce automated data checks and a version history for crypto white papers.",
+      "url": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T08:04:39+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_303bb178f4",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+      "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
+      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+      "source": "CNBC Economy",
+      "published": "2026-11-27T06:50:38+00:00",
+      "topic": "Banking",
+      "importance": "normal",
+      "id": "a_5c665ed3d8",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
+      "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag.",
+      "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+      "source": "CNBC Economy",
+      "published": "2026-11-27T06:09:51+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_c8776d06d1",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Japan’s crypto security group taps SEAL to speed up hack response",
+      "summary": "The partnership comes weeks after a third-party data breach exposed hundreds of thousands of customer email addresses belonging to two Japanese crypto exchanges.",
+      "url": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T05:22:36+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_d31c22e780",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
+      "summary": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts.",
+      "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T04:47:36+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "high",
+      "id": "a_70b3cf5a56",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
+      "source": "CoinDesk",
+      "published": "2026-11-27T04:45:47+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "high",
+      "id": "a_e83549b3e5",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
+      "summary": "",
+      "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
+      "source": "CoinDesk",
+      "published": "2026-11-27T04:29:47+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "high",
+      "id": "a_efda24db38",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
+      "summary": "Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter.",
+      "url": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-27T01:47:38+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_2f59b14afd",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "BNB Chain details new layer-1 for trading, private finance and AI",
+      "summary": "The proposed network will operate alongside BNB Smart Chain and retain BNB as its native token, with a public testnet targeted for the first quarter of 2027.",
+      "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-26T21:42:43+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_676c8c8741",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
+      "summary": "The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.",
+      "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-26T21:33:47+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_def725fcf8",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
+      "summary": "Coinbase and Stand With Crypto argue that the FCA’s proposed DeFi rules could leave UK users without regulated access to decentralized finance.",
+      "url": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-26T21:13:53+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8f0ec8d10c",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
+      "summary": "Japan’s financial regulator is exploring measures to curb illicit finance risks, including potential restrictions on access to DeFi services.",
+      "url": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-26T20:05:18+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_ff09e49efb",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-26T20:03:54+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_b1027564d6",
       "date": "2026-11-26"
     },
     {
@@ -89,7 +595,7 @@
       "title": "Semiconductor chips are the new oil. Here's why",
       "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
       "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-11-26T17:52:15+00:00",
       "topic": "AI",
       "importance": "normal",
@@ -141,28 +647,6 @@
       "date": "2026-11-26"
     },
     {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-26T16:30:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_36af5f81bb",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "FTL plans further fleet expansion after introducing converted A330-300 freighter",
-      "summary": "French carrier using additional capacity to serve Asian routes. French cargo operator FTL Airlines is planning further fleet expansion after introducing a converted Airbus A330-300 freighter. The carrier’s chief executive, Antoine Ferretti, says the airline is looking to acquire more A330s and “develop an A321 cargo division” next year. Paris Vatry-based FTL took delivery of&#8230; The post FTL pl",
-      "url": "https://www.flightglobal.com/fleets/2026/11/ftl-plans-further-fleet-expansion-after-introducing-converted-a330-300-freighter/",
-      "source": "FlightGlobal",
-      "published": "2026-11-26T16:22:23+00:00",
-      "topic": "Aviation Finance",
-      "importance": "normal",
-      "id": "a_49586c7bdf",
-      "date": "2026-11-26"
-    },
-    {
       "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
       "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
       "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
@@ -207,28 +691,6 @@
       "date": "2026-11-26"
     },
     {
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-26T15:30:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_018fbed601",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T15:28:26+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_5c665ed3d8",
-      "date": "2026-11-26"
-    },
-    {
       "title": "Payments systems Memorandum of Understanding",
       "summary": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
       "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
@@ -237,17 +699,6 @@
       "topic": "Banking",
       "importance": "normal",
       "id": "a_3586c3372c",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Marlboro maker Altria explores takeover of UK's Imperial Brands",
-      "summary": "U.S. tobacco group Altria said on Thursday it was considering a possible all-cash offer for ​Imperial Brands.",
-      "url": "https://www.cnbc.com/2026/11/26/marlboro-maker-altria-explores-takeover-of-uks-imperial-brands.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T14:47:37+00:00",
-      "topic": "Investment Banking",
-      "importance": "normal",
-      "id": "a_356fb44a23",
       "date": "2026-11-26"
     },
     {
@@ -262,80 +713,14 @@
       "date": "2026-11-26"
     },
     {
-      "title": "Nvidia and the whole AI trade aren’t out of the woods — not by a long shot",
-      "summary": "The ‘Bank of AI’ faces a host of troubles ahead.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-the-whole-ai-trade-arent-out-of-the-woods-not-by-a-long-shot-bccc0025?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-26T14:00:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_423a4593b3",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-      "summary": "Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.",
-      "url": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T13:47:56+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_39d02e7e9f",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T13:45:04+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Futures point to Black Friday gains on Wall Street as global markets welcome U.S. resilience",
-      "summary": "A rebound off lows for the S&P 500 on Wednesday calms bourses after the tech washout.",
-      "url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-11-26T13:41:00+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_1a2e14cdc3",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "7 bizarre things crypto whales spent a fortune on",
-      "summary": "The crypto rich have spent their fortunes on everything from dinosaur skeletons to rotting fruit, with some purchases defying belief.",
-      "url": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T13:30:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_67a69f6d8e",
-      "date": "2026-11-26"
-    },
-    {
       "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
       "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington.",
       "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "source": "CNBC Top",
+      "source": "CNBC Economy",
       "published": "2026-11-26T12:46:55+00:00",
       "topic": "Macroeconomics",
       "importance": "normal",
       "id": "a_367cd90775",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Avia Solutions Group blames persistent losses and excess AOCs for AirExplore axing",
-      "summary": "Slovakian wet-lease airline abruptly ceased operations on 10 November. Avia Solutions Group (ASG) has blamed persistent losses and an excess of European air operator certificates (AOCs) within its business for the November closure of Slovakian wet-lease subsidiary AirExplore. Bratislava-based AirExplore abruptly ceased operations on 10 November with no explanation provided. It had been running sin",
-      "url": "https://www.flightglobal.com/airlines/2026/11/avia-solutions-group-blames-persistent-losses-and-excess-aocs-for-airexplore-axing/",
-      "source": "FlightGlobal",
-      "published": "2026-11-26T12:35:42+00:00",
-      "topic": "Aviation Finance",
-      "importance": "normal",
-      "id": "a_2b0c2e1f9a",
       "date": "2026-11-26"
     },
     {
@@ -347,17 +732,6 @@
       "topic": "Banking",
       "importance": "high",
       "id": "a_aca97e652e",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-      "summary": "Investors appeared to have shrugged off a fresh set of tariffs unveiled by the White House on Wednesday, targeting more than a dozen major trading partners.",
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T12:22:25+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_8ac571546c",
       "date": "2026-11-26"
     },
     {
@@ -380,28 +754,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_33344b0c90",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-      "summary": "Bitcoin joined US stock futures in a modest relief rally as Talos questioned crypto demand and the broader outlook for the AI trade.",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T11:22:59+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_f396767aef",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-      "summary": "Swiss regulator FINMA said UBS can execute its preferred crisis-resolution strategy, even as the bank faces a separate parliamentary fight over tougher capital requirements.",
-      "url": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T11:17:39+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_484bf7acdf",
       "date": "2026-11-26"
     },
     {
@@ -438,72 +790,6 @@
       "date": "2026-11-26"
     },
     {
-      "title": "Zcash devs urge users to migrate 2% of ZEC supply to accelerate Sapling pool retirement",
-      "summary": "Zcash developers urged users to move funds out of an older shielded transaction pool over concerns that AI advances could compromise its cryptography.",
-      "url": "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T10:15:28+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_0e30c63a36",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-      "summary": "The Morgan Stanley Bitcoin Trust drew $114.1 million in monthly net inflows through Wednesday, while US spot Bitcoin ETF outflows reached $5.39 billion.",
-      "url": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T09:42:34+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_65a2fc8e69",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-      "summary": "The spot Bitcoin ETF will be backed by Bitcoin held in cold storage at a Swiss bank, unlike prior Bitcoin ETPs structured as debt securities.",
-      "url": "https://cointelegraph.com/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T09:18:15+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_710e37e82e",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse",
-      "summary": "Norse Atlantic has suspended all flights and said it may it have to file for bankruptcy, a day after it warned its financial position was \"critical.\"",
-      "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T09:02:30+00:00",
-      "topic": "Stocks",
-      "importance": "critical",
-      "id": "a_a061bf0fa0",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-      "summary": "Latin America’s copper, oil, gas and rare earths could benefit from rising AI energy demand, if infrastructure and fiscal policy attract investment.",
-      "url": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T08:59:11+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_3e37a0cb97",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "No injuries after FedEx MD-11F overruns at Miami",
-      "summary": "Trijet had been arriving from freight carrier's hub in Memphis. US investigators are opening a probe after a FedEx Boeing MD-11 freighter overran after landing at Miami. The aircraft – provisionally identified as N605FE – had been operating flight FX910 from the FedEx hub at Memphis on 25 November. It conducted an approach to Miami’s&#8230; The post No injuries after FedEx MD-11F overruns at Miami",
-      "url": "https://www.flightglobal.com/ops-safety/2026/11/no-injuries-after-fedex-md-11f-overruns-at-miami/",
-      "source": "FlightGlobal",
-      "published": "2026-11-26T08:27:06+00:00",
-      "topic": "Aviation Finance",
-      "importance": "normal",
-      "id": "a_360565d936",
-      "date": "2026-11-26"
-    },
-    {
       "title": "$7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october",
@@ -515,39 +801,6 @@
       "date": "2026-11-26"
     },
     {
-      "title": "Wealthy Europeans look beyond stocks amid AI selloff. Here’s where they’re investing",
-      "summary": "Goldman Sachs Alternatives' inaugural survey of high-net-worth investors found they're increasingly looking to alternatives amid turbulent markets.",
-      "url": "https://www.cnbc.com/2026/11/26/wealthy-europeans-alternative-investments-ai.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T07:23:42+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_a6165674ee",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
-      "source": "CoinDesk",
-      "published": "2026-11-26T06:19:09+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_b3df3ecbff",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report",
-      "summary": "North Korea-linked hackers used DeFi protocols to launder stolen Binance funds, while US prosecutors moved to recover more than $1.1 billion in crypto.",
-      "url": "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T05:53:08+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_0a30060409",
-      "date": "2026-11-26"
-    },
-    {
       "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
       "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
       "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
@@ -556,61 +809,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_3698392333",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
-      "source": "CoinDesk",
-      "published": "2026-11-26T04:46:01+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_64b1100e43",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Senate Democrats urge SEC to scrap crypto, tokenized stock exemptions",
-      "summary": "US Senators Elizabeth Warren and Chris Van Hollen, among others, have taken aim at two recent SEC efforts to ease regulatory requirements for the crypto industry.",
-      "url": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T04:24:45+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_77c4221468",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-      "summary": "S&P Global Ratings said Nvidia's credit rating could be cut by one notch as it flagged \"rising\" management and governance risk at the chipmaker.",
-      "url": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T03:19:44+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_3a08bd3706",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO",
-      "summary": "Denny's reaffirmed its longstanding ties with Jensen Huang following his return as Nvidia CEO, revealing that a plaque had been restored.",
-      "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html",
-      "source": "CNBC Top",
-      "published": "2026-11-26T03:13:43+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_562fe9439e",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "AI labs likely sitting on cryptography ‘bombshells,’ computer scientist says",
-      "summary": "AI is driving a massive wave of mathematical breakthroughs which could have implications for cryptography.",
-      "url": "https://cointelegraph.com/news/ai-labs-likely-sitting-on-cryptography-bombshells-computer-scientist-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-26T01:33:20+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_649b552ea4",
       "date": "2026-11-26"
     },
     {
@@ -628,44 +826,11 @@
       "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
       "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
       "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "source": "CNBC Economy",
+      "source": "CNBC Top",
       "published": "2026-11-25T21:56:43+00:00",
       "topic": "Macroeconomics",
       "importance": "normal",
       "id": "a_21b25dc499",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Switzerland clears 57 jurisdictions for crypto tax data sharing",
-      "summary": "The move paves the way for Switzerland to exchange crypto tax data with foreign authorities starting in 2028 as part of a global effort to combat tax evasion.",
-      "url": "https://cointelegraph.com/news/switzerland-clears-57-jurisdictions-crypto-tax-data-sharing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T21:53:38+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8c18bdfabb",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Braiins warns of Bitcoin mining attacks affecting over 1,000 sites",
-      "summary": "Bitcoin mining pool operator Braiins warned that attackers are exploiting unsecured connections to hijack miners’ computing power and potentially steal rewards.",
-      "url": "https://cointelegraph.com/news/braiins-warns-bitcoin-mining-attacks-affecting-1000-sites?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T21:22:19+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_b2c7462896",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Why ECB collateral eligibility could boost demand for tokenized bonds",
-      "summary": "Past ECB decisions offer clues to the value of using bonds as collateral, while US derivatives exchanges face a different calculation over their Bitcoin holdings.",
-      "url": "https://cointelegraph.com/news/why-ecb-collateral-eligibility-could-boost-demand-tokenized-bonds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T21:11:39+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_f96870c90a",
       "date": "2026-11-25"
     },
     {
@@ -702,28 +867,6 @@
       "date": "2026-11-25"
     },
     {
-      "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-      "summary": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T18:54:51+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_9a7c2ca369",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "French Senate blocks new crypto tax and wallet list critics called a kidnapping risk",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/11/25/french-senate-blocks-new-crypto-tax-and-wallet-list-critics-called-a-kidnapping-risk",
-      "source": "CoinDesk",
-      "published": "2026-11-25T18:24:47+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_2e998724b4",
-      "date": "2026-11-25"
-    },
-    {
       "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
       "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
       "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
@@ -732,28 +875,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_a5ad9ba238",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
-      "summary": "US core inflation rose more than expected in October as markets anticipate a December interest rate hike, which could slow a crypto market recovery.",
-      "url": "https://cointelegraph.com/markets/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T17:53:10+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_dcd3bc301f",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-      "summary": "",
-      "url": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles",
-      "source": "CoinDesk",
-      "published": "2026-11-25T17:38:33+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8576e4171d",
       "date": "2026-11-25"
     },
     {
@@ -768,17 +889,6 @@
       "date": "2026-11-25"
     },
     {
-      "title": "Bitcoin falls toward $57K amid US tariff fears, hot PCE data as Nasdaq drops 4%",
-      "summary": "The prospect of higher US tariffs and hotter-than-expected PCE inflation weighed on Bitcoin, crypto and stocks on Wednesday.",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-57k-us-tariff-pce-data-nasdaq-drops?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T17:33:22+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_66dfa53f1b",
-      "date": "2026-11-25"
-    },
-    {
       "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
       "summary": "",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
@@ -787,28 +897,6 @@
       "topic": "Macroeconomics",
       "importance": "normal",
       "id": "a_087656683e",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
-      "summary": "Nvidia GPU sellers are seeking new buyers after new U.S. rules tightened remote access to advanced AI chips for China-linked customers",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
-      "source": "CNBC Top",
-      "published": "2026-11-25T17:28:24+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_c5e77238d9",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Nvidia agrees to $290M settlement over crypto mining revenue disclosures",
-      "summary": "The proposed settlement would resolve a shareholder lawsuit dating back to 2018 that alleged Nvidia misled investors about its exposure to the cryptocurrency industry.",
-      "url": "https://cointelegraph.com/news/nvidia-agrees-290m-settlement-crypto-mining-revenue-disclosures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-11-25T17:19:33+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_acc053a1ff",
       "date": "2026-11-25"
     },
     {
@@ -834,50 +922,6 @@
       "date": "2026-11-25"
     },
     {
-      "title": "Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade",
-      "summary": "Shares of Anthropic are trading below their IPO price, creating an overhang on other artificial intelligence names.",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
-      "source": "CNBC Top",
-      "published": "2026-11-25T16:05:25+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_5ea0608b92",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "EU bank watchdog seeks European Commission rules for crypto firms offering DeFi lending",
-      "summary": "",
-      "url": "https://www.coindesk.com/policy/2026/11/25/eu-bank-watchdog-seeks-european-commission-rules-for-crypto-firms-offering-defi-lending",
-      "source": "CoinDesk",
-      "published": "2026-11-25T16:02:31+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_9bb23a5916",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Ukrainian lawmakers pass crypto tax and regulation bill expected to bring in $330 million",
-      "summary": "",
-      "url": "https://www.coindesk.com/business/2026/11/25/ukrainian-lawmakers-pass-crypto-tax-and-regulation-bill-expected-to-bring-in-usd330-million",
-      "source": "CoinDesk",
-      "published": "2026-11-25T16:02:07+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_9dd33b0c10",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Crypto Long & Short: Bitcoin investors can’t keep ignoring Japan",
-      "summary": "",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/11/25/crypto-long-and-short-bitcoin-investors-can-t-keep-ignoring-japan",
-      "source": "CoinDesk",
-      "published": "2026-11-25T15:59:44+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_7341ce5b74",
-      "date": "2026-11-25"
-    },
-    {
       "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
       "summary": "⁠Nvidia has made clear⁠ it won't backstop an AI data center until it's nearly ready to run, and that's landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. [&#8230;]",
       "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
@@ -889,28 +933,6 @@
       "date": "2026-11-25"
     },
     {
-      "title": "Best low-interest personal loans of December 2026",
-      "summary": "SoFi, PenFed and Happen Bank have some of the lowest starting APRs on the market.",
-      "url": "https://www.cnbc.com/select/best-low-interest-personal-loans/",
-      "source": "CNBC Top",
-      "published": "2026-11-25T15:27:56+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_4d0ef84eff",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "South Korean crypto exchange Bithumb warns of phishing after deeper October breach probe",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/11/25/south-korean-crypto-exchange-bithumb-warns-of-phishing-after-deeper-october-breach-probe",
-      "source": "CoinDesk",
-      "published": "2026-11-25T14:47:17+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_3dde3d8ae5",
-      "date": "2026-11-25"
-    },
-    {
       "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
       "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
       "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
@@ -919,28 +941,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_423f389373",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-      "summary": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus.",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-      "source": "CNBC Economy",
-      "published": "2026-11-25T14:18:45+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_c5e520f882",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-25T14:10:18+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_98435fc718",
       "date": "2026-11-25"
     }
   ]
