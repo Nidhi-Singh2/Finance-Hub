@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:09:01.604597+00:00",
+  "generated_at": "2026-12-06T19:05:55.699056+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,34 +35,199 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$43.3K",
-      "delta": "−12.23%",
-      "dir": "down",
+      "val": "$46.1K",
+      "delta": "+6.30%",
+      "dir": "up",
       "stale": false,
-      "as_of": "2026-12-05T19:09:01.604575+00:00"
+      "as_of": "2026-12-06T19:05:55.699020+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,323",
-      "delta": "−14.75%",
-      "dir": "down",
+      "val": "$1,445",
+      "delta": "+9.00%",
+      "dir": "up",
       "stale": false,
-      "as_of": "2026-12-05T19:09:01.604591+00:00"
+      "as_of": "2026-12-06T19:05:55.699045+00:00"
     }
   ],
-  "voices": [
-    {
-      "name": "Warren Buffett",
-      "role": "CEO, Berkshire Hathaway",
-      "initials": "WB",
-      "bg": "var(--p-peach)",
-      "quote": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-      "source": "MarketWatch Top",
-      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "date": "2026-12-05"
-    }
-  ],
+  "voices": [],
   "news": [
+    {
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-06T17:32:00+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_542907fd13",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T16:32:36+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_f7ff63c105",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "summary": "",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "source": "CoinDesk",
+      "published": "2026-12-06T16:31:23+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "critical",
+      "id": "a_ca4ec4cb9d",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC Top",
+      "published": "2026-12-06T16:09:14+00:00",
+      "topic": "Macroeconomics",
+      "importance": "high",
+      "id": "a_615482865d",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-06T16:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_d40d742e54",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "source": "CNBC Top",
+      "published": "2026-12-06T15:06:45+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_3e7cf24b95",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T14:20:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "CNBC Top",
+      "published": "2026-12-06T14:19:33+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_47a192ea82",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T14:08:00+00:00",
+      "topic": "Banking",
+      "importance": "normal",
+      "id": "a_3ca5f4a0e7",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-06T14:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_c0e90cb6a1",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T14:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_cff4a9f3e4",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC Top",
+      "published": "2026-12-06T10:24:14+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_33e3e75d11",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T07:40:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_2d7a7d9521",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC Top",
+      "published": "2026-12-06T06:00:01+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_85eeeba19a",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC Top",
+      "published": "2026-12-05T21:18:36+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_27fdf8445e",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T20:22:40+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_35cd8ffa7f",
+      "date": "2026-12-05"
+    },
     {
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
@@ -75,25 +240,14 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-05T18:01:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_d40d742e54",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "source": "CoinDesk",
       "published": "2026-12-05T17:56:00+00:00",
       "topic": "Cryptocurrency",
       "importance": "normal",
-      "id": "a_b3cdc04677",
+      "id": "a_b45209dc15",
       "date": "2026-12-05"
     },
     {
@@ -130,28 +284,6 @@
       "date": "2026-12-05"
     },
     {
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-      "summary": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said.",
-      "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
-      "source": "CNBC Top",
-      "published": "2026-12-05T14:45:08+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_55d7ea9cc3",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-05T14:31:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2026-12-05"
-    },
-    {
       "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
       "summary": "",
       "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
@@ -174,17 +306,6 @@
       "date": "2026-12-05"
     },
     {
-      "title": "AI notetakers are spreading at work. The legal risks are growing",
-      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "source": "CNBC Top",
-      "published": "2026-12-05T14:00:01+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_562d665aa0",
-      "date": "2026-12-05"
-    },
-    {
       "title": "Buy these stocks before 2026 ends, Bank of America says",
       "summary": "Bank of America named a slew of stocks that have plenty of upside before the quarter ends.",
       "url": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
@@ -204,39 +325,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_9cf116a8a6",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-05T13:31:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_bd9f906cb1",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-05T13:24:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_ceac48785f",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "source": "CNBC Top",
-      "published": "2026-12-05T13:00:01+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_3e7cf24b95",
       "date": "2026-12-05"
     },
     {
@@ -339,17 +427,6 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "source": "CNBC Top",
-      "published": "2026-12-05T00:09:30+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_f2bd6a3193",
-      "date": "2026-12-05"
-    },
-    {
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
       "summary": "",
       "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
@@ -386,7 +463,7 @@
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
       "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-12-04T22:49:18+00:00",
       "topic": "AI",
       "importance": "normal",
@@ -416,14 +493,14 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-      "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
       "source": "CNBC Top",
-      "published": "2026-12-04T21:25:21+00:00",
+      "published": "2026-12-04T21:24:04+00:00",
       "topic": "AI",
       "importance": "normal",
-      "id": "a_bf11c4d35f",
+      "id": "a_6d929af919",
       "date": "2026-12-04"
     },
     {
@@ -490,17 +567,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_458c4e6760",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-      "source": "CNBC Top",
-      "published": "2026-12-04T19:49:21+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_89ba897680",
       "date": "2026-12-04"
     },
     {
@@ -578,17 +644,6 @@
       "topic": "Cryptocurrency",
       "importance": "high",
       "id": "a_443de3914d",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-      "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
-      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-      "source": "CNBC Top",
-      "published": "2026-12-04T14:00:32+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_5b8a6ac7ef",
       "date": "2026-12-04"
     },
     {
@@ -812,17 +867,6 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-      "summary": "",
-      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "source": "CoinDesk",
-      "published": "2026-12-04T06:05:43+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_db6dcfb479",
-      "date": "2026-12-04"
-    },
-    {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -831,28 +875,6 @@
       "topic": "Banking",
       "importance": "normal",
       "id": "a_f01b8bd5a5",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
-      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-04T04:52:59+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_416239da29",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
-      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-04T00:37:19+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_89db4fcef0",
       "date": "2026-12-04"
     },
     {
@@ -878,17 +900,6 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-03T22:27:13+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "critical",
-      "id": "a_b6a42f9588",
-      "date": "2026-12-03"
-    },
-    {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -897,17 +908,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_6f6a6832cf",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
-      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-03T22:10:02+00:00",
-      "topic": "Investment Banking",
-      "importance": "normal",
-      "id": "a_12787bef2c",
       "date": "2026-12-03"
     },
     {
@@ -930,17 +930,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_d28a73cd12",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T19:59:55+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_736df73ff2",
       "date": "2026-12-03"
     }
   ]
