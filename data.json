@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:37:04.101333+00:00",
+  "generated_at": "2026-12-14T02:24:39.567647+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,22 +35,32 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$47.9K",
-      "delta": "+1.01%",
-      "dir": "up",
+      "val": "$47.7K",
+      "delta": "−0.36%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-12-13T02:37:04.101304+00:00"
+      "as_of": "2026-12-14T02:24:39.567622+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,468",
-      "delta": "+0.80%",
+      "val": "$1,477",
+      "delta": "+0.66%",
       "dir": "up",
       "stale": false,
-      "as_of": "2026-12-13T02:37:04.101323+00:00"
+      "as_of": "2026-12-14T02:24:39.567641+00:00"
     }
   ],
   "voices": [
+    {
+      "name": "Jerome Powell",
+      "role": "Fed Chair",
+      "initials": "JP",
+      "bg": "var(--p-cream)",
+      "quote": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "date": "2026-12-13"
+    },
     {
       "name": "Jamie Dimon",
       "role": "CEO, JPMorgan Chase",
@@ -74,26 +84,246 @@
   ],
   "news": [
     {
+      "title": "Stock futures rise following a losing week for traders: Live updates",
+      "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "source": "CNBC Top",
+      "published": "2026-12-14T01:42:08+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_4467daeec4",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-14T00:02:43+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_40dd5fc9d9",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-13T23:16:27+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_127d32c541",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T23:00:01+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_89e3a9762d",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T22:47:31+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_96fad73d51",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T19:33:17+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_b6f8d83522",
+      "date": "2026-12-13"
+    },
+    {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "source": "MarketWatch Top",
-      "published": "2026-12-12T23:00:00+00:00",
+      "published": "2026-12-13T18:15:00+00:00",
       "topic": "Valuation",
       "importance": "normal",
       "id": "a_f4991714b9",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.",
-      "url": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
       "source": "CNBC Top",
-      "published": "2026-12-12T20:42:19+00:00",
+      "published": "2026-12-13T17:35:20+00:00",
       "topic": "Macroeconomics",
       "importance": "normal",
-      "id": "a_1c25ef48b9",
-      "date": "2026-12-12"
+      "id": "a_a8b16840a4",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T16:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_8e9cf7ebc3",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-13T15:56:00+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_0011748035",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T15:46:31+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_fb28f0ce37",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-13T15:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_0b381e080f",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T15:00:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_6a52ea042a",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T14:50:37+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_3b36ba57b4",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-13T14:25:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-13T14:00:00+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_8c3b615b6d",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T13:37:55+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_8a8c343a12",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "AI is changing how shoppers find gifts this holiday season",
+      "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T13:00:01+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_7e2edcf561",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-13T10:11:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_fb8f91ad96",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+      "summary": "The companies are discussing a sweetened deal compared with AstraZeneca's $10 billion October offer to buy Rhythm, the newspaper reported.",
+      "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T08:50:28+00:00",
+      "topic": "Investment Banking",
+      "importance": "high",
+      "id": "a_5a8f3ce594",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "summary": "Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.",
+      "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T07:50:02+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_435c0e15d2",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "source": "CNBC Top",
+      "published": "2026-12-13T06:00:01+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_cdadfc666e",
+      "date": "2026-12-13"
     },
     {
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
@@ -143,55 +373,11 @@
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-12-12T16:00:01+00:00",
       "topic": "Stocks",
       "importance": "normal",
       "id": "a_092ecd0f0e",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-      "source": "CNBC Top",
-      "published": "2026-12-12T15:33:14+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_7ed57df9e0",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-      "summary": "The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
-      "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-      "source": "CNBC Top",
-      "published": "2026-12-12T13:35:11+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_c1f1697411",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-12T13:19:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-      "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-      "source": "CNBC Top",
-      "published": "2026-12-12T13:00:01+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_e4d77482d3",
       "date": "2026-12-12"
     },
     {
@@ -228,17 +414,6 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "source": "CNBC Top",
-      "published": "2026-12-11T22:29:18+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_ea0c750509",
-      "date": "2026-12-11"
-    },
-    {
       "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
       "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
       "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -250,25 +425,14 @@
       "date": "2026-12-11"
     },
     {
-      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
-      "summary": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
-      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-      "source": "CNBC Top",
-      "published": "2026-12-11T21:20:43+00:00",
-      "topic": "Stocks",
+      "title": "Congress moves to restrict T-7 trainee flights pending resolution of engineering problems",
+      "summary": "US lawmakers want engineering issues affecting the new Boeing jet fully resolved before any students get in the cockpit. Although the US Air Force is working to phase in the new Boeing T-7A Red Hawk jet trainer as soon as late 2027, lawmakers in Washington may slow that effort. A provision included in the latest&#8230; The post Congress moves to restrict T-7 trainee flights pending resolution of e",
+      "url": "https://www.flightglobal.com/defence/2026/12/congress-moves-to-restrict-t-7-trainee-flights-pending-resolution-of-engineering-problems/",
+      "source": "FlightGlobal",
+      "published": "2026-12-11T20:25:14+00:00",
+      "topic": "Aviation Finance",
       "importance": "normal",
-      "id": "a_6744e3a926",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-      "summary": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
-      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-      "source": "CNBC Top",
-      "published": "2026-12-11T20:26:08+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_4f5a6296b3",
+      "id": "a_7c1575bdda",
       "date": "2026-12-11"
     },
     {
@@ -316,6 +480,17 @@
       "date": "2026-12-11"
     },
     {
+      "title": "Leonardo considers raising Avio stake but is not planning to rival Iceye bid",
+      "summary": "Finnish offer for Italian launch vehicle and propulsion firm described as 'positive signal'. Italian aerospace firm Leonardo is not intending to initiate a rival bid for launch vehicle and engine manufacturer Avio, after its board approved a possible increase in its shareholding to nearly 30%. Avio is currently the subject of a proposed acquisition by&#8230; The post Leonardo considers raising Avi",
+      "url": "https://www.flightglobal.com/space/2026/12/leonardo-considers-raising-avio-stake-but-is-not-planning-to-rival-iceye-bid/",
+      "source": "FlightGlobal",
+      "published": "2026-12-11T16:35:22+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_d8d9a7cdf2",
+      "date": "2026-12-11"
+    },
+    {
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
@@ -338,14 +513,14 @@
       "date": "2026-12-11"
     },
     {
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "source": "CNBC Top",
-      "published": "2026-12-11T15:29:07+00:00",
-      "topic": "AI",
+      "title": "IATA follows female leadership initiative with wider push to attract talent to industry",
+      "summary": "A tripling in female airline CEO representation was among the highlights under the association's 25&#215;2025 initiative. Now its successor scheme the People Forum inherits a bigger challenge of finding 1.5 million new people by 2034. IATA is turning its attention to the wider challenge of meeting the long-term requirement to attract new talent to the&#8230; The post IATA follows female leadership",
+      "url": "https://www.flightglobal.com/airlines/2026/12/iata-follows-female-leadership-initiative-with-wider-push-to-attract-talent-to-industry/",
+      "source": "FlightGlobal",
+      "published": "2026-12-11T15:13:13+00:00",
+      "topic": "Aviation Finance",
       "importance": "normal",
-      "id": "a_193453a1b6",
+      "id": "a_d89d04db12",
       "date": "2026-12-11"
     },
     {
@@ -357,6 +532,17 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_8eb650bcfb",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Tiger feat: Airbus flies first MkIII prototype",
+      "summary": "Upgraded attack helicopter is being developed for France and Spain. Airbus Helicopters has begun flight tests of the first of three prototypes it is developing for the Tiger MkIII upgrade programme ahead of deliveries now scheduled for next decade. An example sourced from the French army, the modified attack helicopter performed its maiden sortie on&#8230; The post Tiger feat: Airbus flies first M",
+      "url": "https://www.flightglobal.com/defence/2026/12/tiger-feat-airbus-flies-first-mkiii-prototype/",
+      "source": "FlightGlobal",
+      "published": "2026-12-11T12:22:23+00:00",
+      "topic": "Aviation Finance",
+      "importance": "high",
+      "id": "a_26369e3505",
       "date": "2026-12-11"
     },
     {
@@ -415,6 +601,28 @@
       "date": "2026-12-11"
     },
     {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "source": "CNBC Top",
+      "published": "2026-12-11T07:02:01+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_cb1d7916b7",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "source": "CNBC Top",
+      "published": "2026-12-11T06:02:14+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_3bc9acee30",
+      "date": "2026-12-11"
+    },
+    {
       "title": "Anthropic warns it may be unable to stop AI from deploying itself",
       "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
       "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -470,17 +678,6 @@
       "date": "2026-12-11"
     },
     {
-      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-      "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-      "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T23:16:48+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_772ea0854b",
-      "date": "2026-12-10"
-    },
-    {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
@@ -489,17 +686,6 @@
       "topic": "Macroeconomics",
       "importance": "high",
       "id": "a_480c20ac8f",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T21:29:16+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_917b5d6d6c",
       "date": "2026-12-10"
     },
     {
@@ -525,17 +711,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T21:14:54+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_f415cca226",
-      "date": "2026-12-10"
-    },
-    {
       "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
       "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
       "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
@@ -547,28 +722,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T20:52:35+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_b888aeb9ec",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-      "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-      "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T19:01:26+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_613f4e3406",
-      "date": "2026-12-10"
-    },
-    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -577,17 +730,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_5dba8b211a",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Nvidia’s China problem: A map through the indictments",
-      "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-      "source": "CNBC Top",
-      "published": "2026-12-10T17:31:32+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_d7190d224c",
       "date": "2026-12-10"
     },
     {
@@ -632,50 +774,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_08a069b808",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T14:58:02+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_5a3136c92e",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T13:00:00+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_32d081112f",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T02:00:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_c089fe6624",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-10T00:38:14+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_d369b31762",
       "date": "2026-12-10"
     },
     {
@@ -864,94 +962,6 @@
       "importance": "normal",
       "id": "a_068e76a0e7",
       "date": "2026-12-04"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-12-04T21:30:00+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_c6088b6429",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-04T15:52:20+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_c3b88363c5",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-04T13:57:27+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_1c72089e0e",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "summary": "Trump said the pair discussed the economy and the labor market.",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-04T13:25:44+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_864afff96a",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-04T09:46:44+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_5aa216df69",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "source": "ECB Press",
-      "published": "2026-12-04T08:15:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_995c88a89e",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-04T06:03:37+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_f01b8bd5a5",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-03T21:28:10+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_830c4ad958",
-      "date": "2026-12-03"
     }
   ]
 }
