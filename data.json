@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:44:02.190249+00:00",
+  "generated_at": "2026-12-20T15:59:16.378103+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,19 +35,19 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$47.3K",
-      "delta": "+5.49%",
-      "dir": "up",
+      "val": "$46.4K",
+      "delta": "−1.85%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-12-19T15:44:02.190213+00:00"
+      "as_of": "2026-12-20T15:59:16.378062+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,563",
-      "delta": "+6.19%",
-      "dir": "up",
+      "val": "$1,533",
+      "delta": "−1.84%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-12-19T15:44:02.190235+00:00"
+      "as_of": "2026-12-20T15:59:16.378088+00:00"
     }
   ],
   "voices": [
@@ -64,25 +64,157 @@
   ],
   "news": [
     {
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-20T15:01:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_626a938a7d",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+      "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "source": "CNBC Top",
+      "published": "2026-12-20T14:30:01+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_28caab0371",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T14:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_7d5e90ff8a",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-20T13:30:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_395a7c07c5",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "source": "CNBC Top",
+      "published": "2026-12-20T13:00:01+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_a7d5a2b4aa",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "source": "CNBC Top",
+      "published": "2026-12-20T12:45:45+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_bfad013a76",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T12:15:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T09:05:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_316173579c",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T07:43:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_872c23106d",
+      "date": "2026-12-20"
+    },
+    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "summary": "“He’s promised to pay me back in full by the end of March.”",
       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch Top",
-      "published": "2026-12-19T15:30:00+00:00",
+      "published": "2026-12-19T22:00:00+00:00",
       "topic": "Investment Banking",
       "importance": "normal",
       "id": "a_22d32ca113",
       "date": "2026-12-19"
     },
     {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-19T15:00:00+00:00",
-      "topic": "Investment Banking",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-19T20:43:28+00:00",
+      "topic": "AI",
       "importance": "normal",
-      "id": "a_81a19036bb",
+      "id": "a_7ca0772128",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-19T20:05:57+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_b08be15a18",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-19T19:31:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_38bca41f4d",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC Top",
+      "published": "2026-12-19T18:19:58+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_97e9fdf179",
       "date": "2026-12-19"
     },
     {
@@ -94,83 +226,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_7eb96ae720",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-19T14:30:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_395a7c07c5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-      "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
-      "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "source": "CNBC Top",
-      "published": "2026-12-19T14:17:14+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_b4714d71e1",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-      "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-      "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-19T14:00:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_24dce086e8",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-      "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
-      "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-      "source": "CNBC Top",
-      "published": "2026-12-19T13:37:15+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_fa1b71daa7",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-19T13:31:00+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_14e87fc14c",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-      "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-19T13:20:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_edb5f4139f",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-      "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-      "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-      "source": "CNBC Top",
-      "published": "2026-12-19T00:10:18+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_14e4348c57",
       "date": "2026-12-19"
     },
     {
@@ -196,17 +251,6 @@
       "date": "2026-12-18"
     },
     {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC Top",
-      "published": "2026-12-18T22:13:40+00:00",
-      "topic": "AI",
-      "importance": "critical",
-      "id": "a_b6d2deed4a",
-      "date": "2026-12-18"
-    },
-    {
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
       "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -218,25 +262,14 @@
       "date": "2026-12-18"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-18T21:58:56+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+      "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
       "source": "CNBC Top",
-      "published": "2026-12-18T21:38:05+00:00",
-      "topic": "AI",
+      "published": "2026-12-18T21:39:48+00:00",
+      "topic": "Stocks",
       "importance": "normal",
-      "id": "a_ce850238ef",
+      "id": "a_06f0c33f65",
       "date": "2026-12-18"
     },
     {
@@ -248,6 +281,17 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_3ea260aa7b",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC Top",
+      "published": "2026-12-18T21:27:34+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_9d22d971fe",
       "date": "2026-12-18"
     },
     {
@@ -306,17 +350,6 @@
       "date": "2026-12-18"
     },
     {
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "source": "CNBC Top",
-      "published": "2026-12-18T19:31:31+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_55fbb5b740",
-      "date": "2026-12-18"
-    },
-    {
       "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
       "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -331,7 +364,7 @@
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-12-18T17:11:02+00:00",
       "topic": "Banking",
       "importance": "normal",
@@ -625,28 +658,6 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-17T17:35:38+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_3c22c60fb3",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-17T17:12:06+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_309f6e5555",
-      "date": "2026-12-17"
-    },
-    {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -691,17 +702,6 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-17T14:30:22+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_978f77430d",
-      "date": "2026-12-17"
-    },
-    {
       "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
       "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
       "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
@@ -713,17 +713,6 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-17T14:00:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_60cf4745b1",
-      "date": "2026-12-17"
-    },
-    {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
       "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
       "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
@@ -732,17 +721,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_569afebb21",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-17T13:13:17+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_29258533ce",
       "date": "2026-12-17"
     },
     {
@@ -776,17 +754,6 @@
       "topic": "Banking",
       "importance": "normal",
       "id": "a_813f386cdb",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-17T04:53:24+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_230d26bf9c",
       "date": "2026-12-17"
     },
     {
@@ -942,6 +909,39 @@
       "importance": "high",
       "id": "a_69d8b2c71d",
       "date": "2026-12-12"
+    },
+    {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "source": "CNBC Finance",
+      "published": "2026-12-12T16:00:01+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_092ecd0f0e",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "source": "CNBC Finance",
+      "published": "2026-12-11T19:52:02+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_09460e9341",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-11T16:00:00+00:00",
+      "topic": "Banking",
+      "importance": "normal",
+      "id": "a_d5a46f8e18",
+      "date": "2026-12-11"
     }
   ]
 }
