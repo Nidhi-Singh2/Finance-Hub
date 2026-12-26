@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:30:51.100824+00:00",
+  "generated_at": "2026-12-26T16:49:41.564313+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,19 +35,19 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$49.4K",
-      "delta": "−0.49%",
+      "val": "$49.3K",
+      "delta": "−0.08%",
       "dir": "down",
       "stale": false,
-      "as_of": "2026-12-25T17:30:51.100801+00:00"
+      "as_of": "2026-12-26T16:49:41.564292+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,570",
-      "delta": "−0.62%",
-      "dir": "down",
+      "val": "$1,575",
+      "delta": "+0.07%",
+      "dir": "up",
       "stale": false,
-      "as_of": "2026-12-25T17:30:51.100816+00:00"
+      "as_of": "2026-12-26T16:49:41.564308+00:00"
     }
   ],
   "voices": [
@@ -63,6 +63,94 @@
     }
   ],
   "news": [
+    {
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
+      "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+      "source": "CNBC Top",
+      "published": "2026-12-26T13:56:32+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_ee19eb46ce",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-26T13:01:00+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_c22bca35f5",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T12:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_72150218e3",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "source": "CNBC Top",
+      "published": "2026-12-26T06:00:01+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_95ac5c5762",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-25T23:25:29+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_e4349ff80b",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T21:50:46+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_a15dab6bb9",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-25T20:30:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_395a7c07c5",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T18:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_cd100d7707",
+      "date": "2026-12-25"
+    },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
@@ -94,17 +182,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_62df4585d5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "source": "CNBC Top",
-      "published": "2026-12-25T12:00:01+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_93102e6e43",
       "date": "2026-12-25"
     },
     {
@@ -141,6 +218,17 @@
       "date": "2026-12-25"
     },
     {
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC Top",
+      "published": "2026-12-25T01:00:01+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_7e29847dcf",
+      "date": "2026-12-25"
+    },
+    {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -163,36 +251,14 @@
       "date": "2026-12-24"
     },
     {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-      "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-24T21:03:00+00:00",
-      "topic": "AI",
+      "title": "New Vietjet-branded Australian airline prepares to challenge Qantas and Virgin",
+      "summary": "The airline has received its first aircraft as it prepares to launch commercial operations in 2027. Vietjet Australia – a new carrier operated by Melbourne-based Cherrie Aviation under the Vietjet brand – plans to launch domestic services in the first half of 2027 in a bid to challenge established Qantas Group and Virgin Australia. The&#8230; The post New Vietjet-branded Australian airline prepare",
+      "url": "https://www.flightglobal.com/airlines/2026/12/new-vietjet-branded-australian-airline-prepares-to-challenge-qantas-and-virgin/",
+      "source": "FlightGlobal",
+      "published": "2026-12-24T18:46:40+00:00",
+      "topic": "Aviation Finance",
       "importance": "normal",
-      "id": "a_806c779011",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-24T21:00:00+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_078e581fbc",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-24T19:08:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_e61c83080a",
+      "id": "a_6f641d9bb6",
       "date": "2026-12-24"
     },
     {
@@ -232,7 +298,7 @@
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-12-24T16:34:28+00:00",
       "topic": "AI",
       "importance": "normal",
@@ -259,17 +325,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_d20564d979",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
-      "source": "CNBC Top",
-      "published": "2026-12-24T15:21:25+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_24c2e4a810",
       "date": "2026-12-24"
     },
     {
@@ -336,6 +391,17 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_f7766692fe",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "US diplomat hits out at Belgium for F-35A order delay",
+      "summary": "US Ambassador slams decision to delay an order for 11 additional F-35As, raising hackles in Brussels. A diplomatic row has erupted between Brussels and a US diplomat over plans to delay the acquisition of 11 additional Lockheed Martin F-35A fighters. The spat stems from the decision of Belgium’s caretaker government to postpone a top-up order&#8230; The post US diplomat hits out at Belgium for F-3",
+      "url": "https://www.flightglobal.com/defence/2026/12/us-diplomat-hits-out-at-belgium-for-f-35a-order-delay/",
+      "source": "FlightGlobal",
+      "published": "2026-12-24T04:28:48+00:00",
+      "topic": "Investment Banking",
+      "importance": "normal",
+      "id": "a_6abfd10599",
       "date": "2026-12-24"
     },
     {
@@ -460,17 +526,6 @@
       "date": "2026-12-23"
     },
     {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "source": "CNBC Top",
-      "published": "2026-12-23T16:40:33+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_85c76d7ad6",
-      "date": "2026-12-23"
-    },
-    {
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
@@ -534,17 +589,6 @@
       "topic": "Cryptocurrency",
       "importance": "high",
       "id": "a_a65a9ca563",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T11:00:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_67e0c803df",
       "date": "2026-12-23"
     },
     {
@@ -724,17 +768,6 @@
       "date": "2026-12-21"
     },
     {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T17:42:29+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_6ecc836367",
-      "date": "2026-12-21"
-    },
-    {
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "summary": "",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -909,39 +942,6 @@
       "importance": "normal",
       "id": "a_c9e85ddc2b",
       "date": "2026-12-17"
-    },
-    {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "source": "CNBC Finance",
-      "published": "2026-12-16T23:48:39+00:00",
-      "topic": "Investment Banking",
-      "importance": "normal",
-      "id": "a_f29427abbb",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "source": "CNBC Finance",
-      "published": "2026-12-16T22:44:02+00:00",
-      "topic": "Banking",
-      "importance": "critical",
-      "id": "a_e7b996785d",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "summary": "Statement from the Bank of England",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "source": "Bank of England",
-      "published": "2026-12-16T10:00:00+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_ae6b764241",
-      "date": "2026-12-16"
     }
   ]
 }
