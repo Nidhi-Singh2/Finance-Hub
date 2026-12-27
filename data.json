@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:49:41.564313+00:00",
+  "generated_at": "2026-12-27T17:19:49.019409+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,19 +35,19 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$49.3K",
-      "delta": "−0.08%",
-      "dir": "down",
+      "val": "$49.9K",
+      "delta": "+1.04%",
+      "dir": "up",
       "stale": false,
-      "as_of": "2026-12-26T16:49:41.564292+00:00"
+      "as_of": "2026-12-27T17:19:49.019378+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,575",
-      "delta": "+0.07%",
+      "val": "$1,595",
+      "delta": "+1.13%",
       "dir": "up",
       "stale": false,
-      "as_of": "2026-12-26T16:49:41.564308+00:00"
+      "as_of": "2026-12-27T17:19:49.019401+00:00"
     }
   ],
   "voices": [
@@ -64,6 +64,116 @@
   ],
   "news": [
     {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-27T16:45:00+00:00",
+      "topic": "Valuation",
+      "importance": "normal",
+      "id": "a_f4991714b9",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-27T15:30:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_395a7c07c5",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-27T15:25:00+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_678cf68760",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "source": "CNBC Top",
+      "published": "2026-12-27T14:17:41+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_bfdcda89df",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2026-12-27T14:00:00+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_4707f4871a",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-27T14:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_d1da4c1b77",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-27T12:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_503b420299",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T21:30:32+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "high",
+      "id": "a_6054a35ee3",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T18:25:12+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_357ccca505",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T18:00:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_b35656713d",
+      "date": "2026-12-26"
+    },
+    {
       "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
       "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
       "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
@@ -72,17 +182,6 @@
       "topic": "Investment Banking",
       "importance": "normal",
       "id": "a_ee19eb46ce",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-26T13:01:00+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_c22bca35f5",
       "date": "2026-12-26"
     },
     {
@@ -127,17 +226,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_a15dab6bb9",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-25T20:30:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_395a7c07c5",
       "date": "2026-12-25"
     },
     {
@@ -262,17 +350,6 @@
       "date": "2026-12-24"
     },
     {
-      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-      "summary": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "source": "CNBC Top",
-      "published": "2026-12-24T18:39:51+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_c6b6627e39",
-      "date": "2026-12-24"
-    },
-    {
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
       "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -336,17 +413,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_4b0902bd4c",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "summary": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding.",
-      "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
-      "source": "CNBC Top",
-      "published": "2026-12-24T13:10:13+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_4d0e71ee1c",
       "date": "2026-12-24"
     },
     {
@@ -504,17 +570,6 @@
       "date": "2026-12-23"
     },
     {
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T17:14:51+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_720a3a46df",
-      "date": "2026-12-23"
-    },
-    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -578,17 +633,6 @@
       "topic": "Banking",
       "importance": "normal",
       "id": "a_aba8496b02",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T12:30:44+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_a65a9ca563",
       "date": "2026-12-23"
     },
     {
@@ -746,28 +790,6 @@
       "date": "2026-12-21"
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T18:13:37+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_8d65c73ac9",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T18:05:35+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_2f9c81b901",
-      "date": "2026-12-21"
-    },
-    {
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "summary": "",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -919,28 +941,6 @@
       "topic": "Macroeconomics",
       "importance": "normal",
       "id": "a_57ab1f00f5",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Monetary Policy Committee dates for 2028",
-      "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "source": "Bank of England",
-      "published": "2026-12-17T12:00:00+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_813f386cdb",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-17T00:01:01+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_c9e85ddc2b",
       "date": "2026-12-17"
     }
   ]
