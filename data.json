@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:30:02.136341+00:00",
+  "generated_at": "2027-01-01T18:46:32.337637+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,43 +35,153 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$49.1K",
-      "delta": "+1.37%",
-      "dir": "up",
+      "val": "$49.0K",
+      "delta": "−0.06%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2026-12-31T18:30:02.136315+00:00"
+      "as_of": "2027-01-01T18:46:32.337605+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,580",
-      "delta": "+1.22%",
+      "val": "$1,615",
+      "delta": "+2.26%",
       "dir": "up",
       "stale": false,
-      "as_of": "2026-12-31T18:30:02.136331+00:00"
+      "as_of": "2027-01-01T18:46:32.337628+00:00"
     }
   ],
   "voices": [],
   "news": [
     {
-      "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T18:23:08+00:00",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2027-01-01T17:45:00+00:00",
       "topic": "AI",
       "importance": "normal",
-      "id": "a_e9edebdce2",
+      "id": "a_395a7c07c5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Top",
+      "published": "2027-01-01T17:22:10+00:00",
+      "topic": "AI",
+      "importance": "high",
+      "id": "a_3dc71fc979",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-01T17:13:39+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_7535e9bee3",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-01T16:14:13+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_5f557d4e20",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-01T13:33:03+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_167d6dd24f",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-01T13:31:03+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-01T12:20:41+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "high",
+      "id": "a_55ea786e9d",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC Top",
+      "published": "2026-12-31T23:22:08+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_f4cd2fd6fc",
       "date": "2026-12-31"
     },
     {
-      "title": "How the stock market has been transformed heading into 2027",
-      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-      "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-31T18:16:00+00:00",
-      "topic": "Stocks",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T19:27:58+00:00",
+      "topic": "AI",
       "importance": "normal",
-      "id": "a_9948b45b9c",
+      "id": "a_9c4c6d98ae",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "source": "CNBC Top",
+      "published": "2026-12-31T19:21:31+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_a9db104edf",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
+      "summary": "US aviation industry representatives argue that the proposed tariff would undermine domestic aerospace interests rather than advance Washington’s trade objectives. US carriers are pushing back against a proposed 10% tariff on aircraft imports from Brazil, warning that the measure would harm the US aerospace industry and increase costs for carriers reliant on Embraer jets. In&#8230; The post US air",
+      "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T19:18:44+00:00",
+      "topic": "Macroeconomics",
+      "importance": "normal",
+      "id": "a_78411eb7d7",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T18:30:00+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_f4d3ccc37a",
       "date": "2026-12-31"
     },
     {
@@ -83,39 +193,6 @@
       "topic": "AI",
       "importance": "high",
       "id": "a_b58f806f43",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T18:04:43+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_16fa7affa3",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-      "summary": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
-      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T18:04:39+00:00",
-      "topic": "Stocks",
-      "importance": "normal",
-      "id": "a_6b2ef1ea82",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-      "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-31T18:01:00+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_d0026de8fe",
       "date": "2026-12-31"
     },
     {
@@ -152,28 +229,6 @@
       "date": "2026-12-31"
     },
     {
-      "title": "Three big things that will shape the U.S. economy in 2027",
-      "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-      "url": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "source": "MarketWatch Top",
-      "published": "2026-12-31T16:52:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_256efed4cf",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-31T14:10:18+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2026-12-31"
-    },
-    {
       "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
       "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
       "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -185,17 +240,6 @@
       "date": "2026-12-31"
     },
     {
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T12:27:24+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_82aa5adf03",
-      "date": "2026-12-31"
-    },
-    {
       "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
       "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
       "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -204,6 +248,17 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_840a0fe9fc",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s",
+      "summary": "Agreement enables Spanish carrier to secure earlier delivery date for first A350s and part-own almost half of its incoming Airbus widebodies. Air Europa and lessor AerCap have agreed to establish a joint venture through which each party will own 50% of up to 17 Airbus A350-900s destined for the Spanish carrier. The 50:50 venture, which&#8230; The post Air Europa enters joint venture deal with AerC",
+      "url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T10:10:58+00:00",
+      "topic": "Aviation Finance",
+      "importance": "normal",
+      "id": "a_879cd67a96",
       "date": "2026-12-31"
     },
     {
@@ -287,7 +342,7 @@
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
       "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "source": "CNBC Top",
+      "source": "CNBC Finance",
       "published": "2026-12-30T19:43:41+00:00",
       "topic": "Macroeconomics",
       "importance": "normal",
@@ -306,6 +361,17 @@
       "date": "2026-12-30"
     },
     {
+      "title": "Shield completes first tethered engine test of X-Bat in vertical position",
+      "summary": "The revolutionary uncrewed jet will launch and recover vertically using a mobile rail system. US defence start-up Shield (formerly Shield AI) has logged its first tethered engine ignition of the new X-Bat uncrewed fighter jet. The test event at Shield's facility in Newton, Kansas, focused on assessing the vertical take-off and landing-capable X-Bat in its&#8230; The post Shield completes first tet",
+      "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T19:20:43+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_a8bcddd76d",
+      "date": "2026-12-30"
+    },
+    {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
       "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -317,6 +383,17 @@
       "date": "2026-12-30"
     },
     {
+      "title": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet",
+      "summary": "The airline now has 17 firm orders for the extra-long-range narrowbody. Icelandair has firmed orders for four more Airbus A321XLRs as part of the predominantly Boeing operator’s long-term strategy to renew its fleet and expand its network. Announced on 30 December, the additional orders bring the carrier’s total firm commitments for the XLR to 17.&#8230; The post Icelandair expands A321XLR order a",
+      "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T18:55:14+00:00",
+      "topic": "Aviation Finance",
+      "importance": "normal",
+      "id": "a_f80382ef77",
+      "date": "2026-12-30"
+    },
+    {
       "title": "Bittensor co-founder pledges to repay users after $39M hack",
       "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
       "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -325,17 +402,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_0185ed5a0c",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Google says the Gemini hack was material. It hasn’t said why",
-      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "source": "CNBC Top",
-      "published": "2026-12-30T18:24:15+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_f6567a4cab",
       "date": "2026-12-30"
     },
     {
@@ -372,58 +438,14 @@
       "date": "2026-12-30"
     },
     {
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T13:07:52+00:00",
-      "topic": "Cryptocurrency",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "CNBC Top",
+      "published": "2026-12-30T04:51:27+00:00",
+      "topic": "AI",
       "importance": "normal",
-      "id": "a_6ef9f4c809",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T13:03:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_9fb05f9f74",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T11:44:23+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_41760a6b53",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T11:00:00+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_e9d966ae15",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
-      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T10:25:56+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_6b5d0e0029",
+      "id": "a_58271c2fa5",
       "date": "2026-12-30"
     },
     {
@@ -636,39 +658,6 @@
       "date": "2026-12-24"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-24T15:00:00+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_4b0902bd4c",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T22:19:38+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_11749c5033",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T18:51:10+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_bfd44ff815",
-      "date": "2026-12-23"
-    },
-    {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
       "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
       "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
@@ -755,72 +744,6 @@
       "importance": "normal",
       "id": "a_1a9843d7e9",
       "date": "2026-12-18"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "published": "2026-12-18T17:11:02+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_ee18603ae6",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "source": "ECB Press",
-      "published": "2026-12-18T14:00:00+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_eaa91a78fa",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "source": "ECB Press",
-      "published": "2026-12-18T09:00:00+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_2ac1b8d00b",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Economy",
-      "published": "2026-12-18T03:58:03+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_1d4335b52c",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-12-17T20:30:00+00:00",
-      "topic": "Banking",
-      "importance": "normal",
-      "id": "a_de2d00f462",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC Finance",
-      "published": "2026-12-17T19:40:59+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_dac3809f4e",
-      "date": "2026-12-17"
     }
   ]
 }
