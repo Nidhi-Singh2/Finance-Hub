@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:46:32.337637+00:00",
+  "generated_at": "2027-01-02T17:16:50.918531+00:00",
   "kpis": [
     {
       "name": "S&P 500",
@@ -35,33 +35,121 @@
     },
     {
       "name": "Bitcoin",
-      "val": "$49.0K",
-      "delta": "−0.06%",
+      "val": "$46.9K",
+      "delta": "−4.80%",
       "dir": "down",
       "stale": false,
-      "as_of": "2027-01-01T18:46:32.337605+00:00"
+      "as_of": "2027-01-02T17:16:50.918506+00:00"
     },
     {
       "name": "Ethereum",
-      "val": "$1,615",
-      "delta": "+2.26%",
-      "dir": "up",
+      "val": "$1,497",
+      "delta": "−7.79%",
+      "dir": "down",
       "stale": false,
-      "as_of": "2027-01-01T18:46:32.337628+00:00"
+      "as_of": "2027-01-02T17:16:50.918523+00:00"
     }
   ],
   "voices": [],
   "news": [
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "source": "MarketWatch Top",
-      "published": "2027-01-01T17:45:00+00:00",
+      "published": "2027-01-02T17:00:00+00:00",
+      "topic": "Valuation",
+      "importance": "normal",
+      "id": "a_f4991714b9",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "summary": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "source": "CNBC Top",
+      "published": "2027-01-02T16:18:39+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_22c9ad1428",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "source": "CNBC Top",
+      "published": "2027-01-02T15:22:08+00:00",
+      "topic": "Aviation Finance",
+      "importance": "normal",
+      "id": "a_9857fee710",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+      "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2027-01-02T15:15:00+00:00",
+      "topic": "Banking",
+      "importance": "normal",
+      "id": "a_d0026de8fe",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+      "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+      "source": "MarketWatch Top",
+      "published": "2027-01-02T15:15:00+00:00",
+      "topic": "Stocks",
+      "importance": "normal",
+      "id": "a_b89e132673",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T13:53:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_8dded07b07",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T08:51:00+00:00",
+      "topic": "Cryptocurrency",
+      "importance": "normal",
+      "id": "a_73630a518d",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "summary": "The proposed framework combines safety duties with support for AI development.",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T07:31:00+00:00",
       "topic": "AI",
       "importance": "normal",
-      "id": "a_395a7c07c5",
-      "date": "2027-01-01"
+      "id": "a_c93825be7f",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC Top",
+      "published": "2027-01-02T05:01:01+00:00",
+      "topic": "AI",
+      "importance": "normal",
+      "id": "a_ec8a19e113",
+      "date": "2027-01-02"
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -108,17 +196,6 @@
       "date": "2027-01-01"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2027-01-01T13:31:03+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "normal",
-      "id": "a_8dded07b07",
-      "date": "2027-01-01"
-    },
-    {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
       "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -152,28 +229,6 @@
       "date": "2026-12-31"
     },
     {
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T19:21:31+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_a9db104edf",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
-      "summary": "US aviation industry representatives argue that the proposed tariff would undermine domestic aerospace interests rather than advance Washington’s trade objectives. US carriers are pushing back against a proposed 10% tariff on aircraft imports from Brazil, warning that the measure would harm the US aerospace industry and increase costs for carriers reliant on Embraer jets. In&#8230; The post US air",
-      "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T19:18:44+00:00",
-      "topic": "Macroeconomics",
-      "importance": "normal",
-      "id": "a_78411eb7d7",
-      "date": "2026-12-31"
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -182,17 +237,6 @@
       "topic": "AI",
       "importance": "normal",
       "id": "a_f4d3ccc37a",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "source": "CNBC Top",
-      "published": "2026-12-31T18:06:35+00:00",
-      "topic": "AI",
-      "importance": "high",
-      "id": "a_b58f806f43",
       "date": "2026-12-31"
     },
     {
@@ -248,17 +292,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_840a0fe9fc",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s",
-      "summary": "Agreement enables Spanish carrier to secure earlier delivery date for first A350s and part-own almost half of its incoming Airbus widebodies. Air Europa and lessor AerCap have agreed to establish a joint venture through which each party will own 50% of up to 17 Airbus A350-900s destined for the Spanish carrier. The 50:50 venture, which&#8230; The post Air Europa enters joint venture deal with AerC",
-      "url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T10:10:58+00:00",
-      "topic": "Aviation Finance",
-      "importance": "normal",
-      "id": "a_879cd67a96",
       "date": "2026-12-31"
     },
     {
@@ -361,17 +394,6 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Shield completes first tethered engine test of X-Bat in vertical position",
-      "summary": "The revolutionary uncrewed jet will launch and recover vertically using a mobile rail system. US defence start-up Shield (formerly Shield AI) has logged its first tethered engine ignition of the new X-Bat uncrewed fighter jet. The test event at Shield's facility in Newton, Kansas, focused on assessing the vertical take-off and landing-capable X-Bat in its&#8230; The post Shield completes first tet",
-      "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T19:20:43+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_a8bcddd76d",
-      "date": "2026-12-30"
-    },
-    {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
       "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -380,17 +402,6 @@
       "topic": "Cryptocurrency",
       "importance": "normal",
       "id": "a_224333a507",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet",
-      "summary": "The airline now has 17 firm orders for the extra-long-range narrowbody. Icelandair has firmed orders for four more Airbus A321XLRs as part of the predominantly Boeing operator’s long-term strategy to renew its fleet and expand its network. Announced on 30 December, the additional orders bring the carrier’s total firm commitments for the XLR to 17.&#8230; The post Icelandair expands A321XLR order a",
-      "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T18:55:14+00:00",
-      "topic": "Aviation Finance",
-      "importance": "normal",
-      "id": "a_f80382ef77",
       "date": "2026-12-30"
     },
     {
@@ -405,25 +416,14 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T16:21:32+00:00",
-      "topic": "Cryptocurrency",
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "source": "CNBC Top",
+      "published": "2026-12-30T18:14:38+00:00",
+      "topic": "AI",
       "importance": "normal",
-      "id": "a_7c6c181976",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-30T15:59:01+00:00",
-      "topic": "Cryptocurrency",
-      "importance": "high",
-      "id": "a_5c3eb3c4e6",
+      "id": "a_bdcd1c307e",
       "date": "2026-12-30"
     },
     {
@@ -733,17 +733,6 @@
       "importance": "normal",
       "id": "a_973c165f71",
       "date": "2026-12-21"
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Finance",
-      "published": "2026-12-18T19:54:20+00:00",
-      "topic": "AI",
-      "importance": "normal",
-      "id": "a_1a9843d7e9",
-      "date": "2026-12-18"
     }
   ]
 }
